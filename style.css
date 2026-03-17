@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+    <meta charset="UTF-8">
+    <title>Epsteiniana | The Quad-Core Nexus</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vis-network/9.1.2/standalone/umd/vis-network.min.js"></script>
+    <style>
+        body, html { margin: 0; padding: 0; height: 100%; background: #0b0e14; overflow: hidden; font-family: 'Courier New', monospace; }
+        #ticker-wrap { background: #962d22; height: 35px; border-bottom: 2px solid #641e16; display: flex; align-items: center; z-index: 100; position: relative; }
+        .ticker { white-space: nowrap; padding-left: 100%; animation: marquee 45s linear infinite; color: white; font-weight: bold; font-size: 13px; }
+        @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-200%); } }
+        #navigator-stage { height: calc(100vh - 35px); width: 100vw; background: #ffffff; }
+    </style>
+</head>
+<body onload="initNexus()">
+    <div id="ticker-wrap">
+        <div class="ticker">[EPSTEINIANA QUAD-CORE] --- MAXWELL / ANDREW / MANDELSON / JEREMY --- JMAIL FORENSICS ACTIVE --- TRAVERSING OUTWARD FILAMENTS ---</div>
+    </div>
+    <div id="navigator-stage"></div>
+    <script src="code.js"></script>
+</body>
+</html>
